@@ -176,7 +176,6 @@ export LESSCHARSET=utf-8                          # 因为git log默认使用 le
 # http proxy
 if [[ $(uname -r) =~ WSL ]]; then
     export proxyhost=$(cat /etc/resolv.conf | grep nameserver | awk '{ print $2 }')
-    echo "winhost: $proxyhost"
 fi
 function proxy(){
     export http_proxy="$proxyhost:10809"
